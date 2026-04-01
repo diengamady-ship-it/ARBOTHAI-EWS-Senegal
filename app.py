@@ -773,7 +773,7 @@ with right:
 # ============================================================
 # SIGNATURE
 # ============================================================
-GITHUB_URL = "https://github.com/idiouf/ARBOTHAI-EWS-Senegal"
+GITHUB_URL = "https://github.com/diengamady-ship-it/ARBOTHAI-EWS-Senegal"
 
 st.markdown(f"""
 <hr style="margin-top:15px; margin-bottom:12px; border:0.5px solid #ddd;">
