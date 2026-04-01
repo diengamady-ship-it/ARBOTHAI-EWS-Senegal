@@ -769,19 +769,6 @@ with right:
     st.markdown('</div>', unsafe_allow_html=True)
 
 
-# ============================================================
-# DESCRIPTIVE INFORMATION PANEL
-# ============================================================
-st.markdown("---", unsafe_allow_html=True)
-
-d1, d2, d3 = st.columns(3)
-with d1:
-    st.markdown(f'<div class="desc-block">{TEXT["desc_data_source"][lang]}</div>', unsafe_allow_html=True)
-with d2:
-    st.markdown(f'<div class="desc-block">{TEXT["desc_methodology"][lang]}</div>', unsafe_allow_html=True)
-with d3:
-    st.markdown(f'<div class="desc-block">{TEXT["desc_interpretation"][lang]}</div>', unsafe_allow_html=True)
-
 
 # ============================================================
 # SIGNATURE
